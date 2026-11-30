@@ -1,0 +1,11 @@
+table,rows,columns,duplicate_rows,null_cells,null_pct
+support_tickets,5328,8,0,677,1.59
+customer_feedback,29012,5,0,0,0.0
+order_items,104246,6,0,0,0.0
+products,480,6,0,0,0.0
+customers,5200,7,0,0,0.0
+deliveries,48680,7,0,5988,1.76
+orders,48680,9,0,0,0.0
+app_sessions,149218,9,372,2534,0.19
+service_outreach,10656,6,0,0,0.0
+warehouses,8,4,0,0,0.0

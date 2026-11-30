@@ -1,0 +1,481 @@
+sku,category,product_name,list_price_inr,brand_tier,introduced_at
+SKU00001,Beauty,Beauty Item 001,1218.58,Standard,2023-01-01
+SKU00002,Grocery & Pantry,Grocery & Pantry Item 002,144.12,Standard,2023-01-01
+SKU00003,Kitchen,Kitchen Item 003,949.41,Value,2023-01-01
+SKU00004,Beauty,Beauty Item 004,239.2,Standard,2023-01-01
+SKU00005,Kitchen,Kitchen Item 005,908.58,Standard,2023-01-01
+SKU00006,Beauty,Beauty Item 006,479.48,Standard,2023-01-01
+SKU00007,Personal Care,Personal Care Item 007,395.66,Value,2023-01-01
+SKU00008,Kitchen,Kitchen Item 008,1388.02,Value,2023-01-01
+SKU00009,Home Essentials,Home Essentials Item 009,445.04,Standard,2023-01-01
+SKU00010,Electronics Accessories,Electronics Accessories Item 010,843.34,Standard,2023-01-01
+SKU00011,Personal Care,Personal Care Item 011,885.14,Standard,2023-01-01
+SKU00012,Pet Supplies,Pet Supplies Item 012,554.47,Standard,2023-01-01
+SKU00013,Personal Care,Personal Care Item 013,384.21,Standard,2023-01-01
+SKU00014,Grocery & Pantry,Grocery & Pantry Item 014,454.17,Standard,2023-01-01
+SKU00015,Kitchen,Kitchen Item 015,1354.85,Premium,2023-01-01
+SKU00016,Grocery & Pantry,Grocery & Pantry Item 016,488.37,Standard,2023-01-01
+SKU00017,Grocery & Pantry,Grocery & Pantry Item 017,329.91,Value,2023-01-01
+SKU00018,Home Essentials,Home Essentials Item 018,397.88,Standard,2023-01-01
+SKU00019,Grocery & Pantry,Grocery & Pantry Item 019,378.87,Standard,2023-01-01
+SKU00020,Home Essentials,Home Essentials Item 020,1126.38,Premium,2023-01-01
+SKU00021,Fitness & Wellness,Fitness & Wellness Item 021,484.91,Value,2023-01-01
+SKU00022,Grocery & Pantry,Grocery & Pantry Item 022,441.61,Standard,2023-01-01
+SKU00023,Beauty,Beauty Item 023,963.43,Standard,2023-01-01
+SKU00024,Fitness & Wellness,Fitness & Wellness Item 024,741.97,Premium,2023-01-01
+SKU00025,Grocery & Pantry,Grocery & Pantry Item 025,1326.16,Standard,2023-01-01
+SKU00026,Grocery & Pantry,Grocery & Pantry Item 026,202.52,Standard,2023-01-01
+SKU00027,Home Essentials,Home Essentials Item 027,3678.08,Value,2023-01-01
+SKU00028,Home Essentials,Home Essentials Item 028,557.54,Value,2023-01-01
+SKU00029,Home Essentials,Home Essentials Item 029,985.18,Value,2023-01-01
+SKU00030,Home Essentials,Home Essentials Item 030,916.42,Premium,2023-01-01
+SKU00031,Home Essentials,Home Essentials Item 031,1334.18,Standard,2023-01-01
+SKU00032,Electronics Accessories,Electronics Accessories Item 032,1911.46,Standard,2023-01-01
+SKU00033,Fitness & Wellness,Fitness & Wellness Item 033,503.17,Standard,2023-01-01
+SKU00034,Grocery & Pantry,Grocery & Pantry Item 034,296.63,Standard,2023-01-01
+SKU00035,Grocery & Pantry,Grocery & Pantry Item 035,167.54,Standard,2023-01-01
+SKU00036,Grocery & Pantry,Grocery & Pantry Item 036,369.93,Value,2023-01-01
+SKU00037,Home Essentials,Home Essentials Item 037,2082.01,Standard,2023-01-01
+SKU00038,Grocery & Pantry,Grocery & Pantry Item 038,190.8,Value,2023-01-01
+SKU00039,Personal Care,Personal Care Item 039,436.27,Standard,2023-01-01
+SKU00040,Kitchen,Kitchen Item 040,4429.21,Standard,2023-01-01
+SKU00041,Beauty,Beauty Item 041,243.6,Standard,2023-01-01
+SKU00042,Fitness & Wellness,Fitness & Wellness Item 042,2009.78,Value,2023-01-01
+SKU00043,Home Essentials,Home Essentials Item 043,435.97,Standard,2023-01-01
+SKU00044,Home Essentials,Home Essentials Item 044,1191.4,Value,2023-01-01
+SKU00045,Personal Care,Personal Care Item 045,325.14,Standard,2023-01-01
+SKU00046,Kitchen,Kitchen Item 046,587.21,Standard,2023-01-01
+SKU00047,Beauty,Beauty Item 047,906.72,Standard,2023-01-01
+SKU00048,Kitchen,Kitchen Item 048,660.71,Standard,2023-01-01
+SKU00049,Grocery & Pantry,Grocery & Pantry Item 049,231.05,Value,2023-01-01
+SKU00050,Home Essentials,Home Essentials Item 050,487.63,Standard,2023-01-01
+SKU00051,Home Essentials,Home Essentials Item 051,1418.63,Standard,2023-01-01
+SKU00052,Beauty,Beauty Item 052,698.47,Premium,2023-01-01
+SKU00053,Beauty,Beauty Item 053,333.86,Value,2023-01-01
+SKU00054,Grocery & Pantry,Grocery & Pantry Item 054,241.44,Standard,2023-01-01
+SKU00055,Pet Supplies,Pet Supplies Item 055,771.95,Standard,2023-01-01
+SKU00056,Home Essentials,Home Essentials Item 056,1486.77,Value,2023-01-01
+SKU00057,Personal Care,Personal Care Item 057,491.9,Value,2023-01-01
+SKU00058,Grocery & Pantry,Grocery & Pantry Item 058,669.02,Standard,2023-01-01
+SKU00059,Kitchen,Kitchen Item 059,1807.66,Standard,2023-01-01
+SKU00060,Kitchen,Kitchen Item 060,426.87,Standard,2023-01-01
+SKU00061,Home Essentials,Home Essentials Item 061,1260.44,Standard,2023-01-01
+SKU00062,Home Essentials,Home Essentials Item 062,803.77,Standard,2023-01-01
+SKU00063,Home Essentials,Home Essentials Item 063,1611.11,Standard,2023-01-01
+SKU00064,Beauty,Beauty Item 064,715.9,Standard,2023-01-01
+SKU00065,Kitchen,Kitchen Item 065,1389.83,Premium,2023-01-01
+SKU00066,Pet Supplies,Pet Supplies Item 066,298.87,Value,2023-01-01
+SKU00067,Grocery & Pantry,Grocery & Pantry Item 067,665.87,Value,2023-01-01
+SKU00068,Grocery & Pantry,Grocery & Pantry Item 068,1222.77,Value,2023-01-01
+SKU00069,Home Essentials,Home Essentials Item 069,808.52,Standard,2023-01-01
+SKU00070,Home Essentials,Home Essentials Item 070,560.95,Value,2023-01-01
+SKU00071,Pet Supplies,Pet Supplies Item 071,1239.73,Standard,2023-01-01
+SKU00072,Home Essentials,Home Essentials Item 072,901.7,Standard,2023-01-01
+SKU00073,Grocery & Pantry,Grocery & Pantry Item 073,384.86,Standard,2023-01-01
+SKU00074,Grocery & Pantry,Grocery & Pantry Item 074,440.18,Value,2023-01-01
+SKU00075,Kitchen,Kitchen Item 075,589.97,Standard,2023-01-01
+SKU00076,Kitchen,Kitchen Item 076,932.21,Value,2023-01-01
+SKU00077,Grocery & Pantry,Grocery & Pantry Item 077,535.99,Value,2023-01-01
+SKU00078,Kitchen,Kitchen Item 078,1146.9,Standard,2023-01-01
+SKU00079,Kitchen,Kitchen Item 079,555.83,Premium,2023-01-01
+SKU00080,Beauty,Beauty Item 080,267.79,Standard,2023-01-01
+SKU00081,Beauty,Beauty Item 081,299.74,Standard,2023-01-01
+SKU00082,Home Essentials,Home Essentials Item 082,915.38,Value,2023-01-01
+SKU00083,Grocery & Pantry,Grocery & Pantry Item 083,521.77,Standard,2023-01-01
+SKU00084,Beauty,Beauty Item 084,1046.87,Standard,2023-01-01
+SKU00085,Kitchen,Kitchen Item 085,475.28,Value,2023-01-01
+SKU00086,Pet Supplies,Pet Supplies Item 086,983.07,Value,2023-01-01
+SKU00087,Home Essentials,Home Essentials Item 087,452.38,Standard,2023-01-01
+SKU00088,Home Essentials,Home Essentials Item 088,1373.74,Standard,2023-01-01
+SKU00089,Home Essentials,Home Essentials Item 089,3036.57,Value,2023-01-01
+SKU00090,Beauty,Beauty Item 090,1191.86,Standard,2023-01-01
+SKU00091,Home Essentials,Home Essentials Item 091,2502.8,Standard,2023-01-01
+SKU00092,Pet Supplies,Pet Supplies Item 092,1111.21,Value,2023-01-01
+SKU00093,Grocery & Pantry,Grocery & Pantry Item 093,370.82,Standard,2023-01-01
+SKU00094,Grocery & Pantry,Grocery & Pantry Item 094,637.04,Value,2023-01-01
+SKU00095,Pet Supplies,Pet Supplies Item 095,1444.61,Premium,2023-01-01
+SKU00096,Home Essentials,Home Essentials Item 096,902.39,Standard,2023-01-01
+SKU00097,Personal Care,Personal Care Item 097,1005.31,Standard,2023-01-01
+SKU00098,Home Essentials,Home Essentials Item 098,440.69,Premium,2023-01-01
+SKU00099,Home Essentials,Home Essentials Item 099,693.98,Value,2023-01-01
+SKU00100,Grocery & Pantry,Grocery & Pantry Item 100,764.33,Premium,2023-01-01
+SKU00101,Kitchen,Kitchen Item 101,1196.85,Standard,2023-01-01
+SKU00102,Beauty,Beauty Item 102,668.59,Standard,2023-01-01
+SKU00103,Electronics Accessories,Electronics Accessories Item 103,1329.96,Standard,2023-01-01
+SKU00104,Home Essentials,Home Essentials Item 104,1671.28,Premium,2023-01-01
+SKU00105,Home Essentials,Home Essentials Item 105,536.84,Value,2023-01-01
+SKU00106,Home Essentials,Home Essentials Item 106,253.02,Standard,2023-01-01
+SKU00107,Personal Care,Personal Care Item 107,347.48,Standard,2023-01-01
+SKU00108,Home Essentials,Home Essentials Item 108,1231.83,Standard,2023-01-01
+SKU00109,Grocery & Pantry,Grocery & Pantry Item 109,316.49,Premium,2023-01-01
+SKU00110,Kitchen,Kitchen Item 110,1283.1,Standard,2023-01-01
+SKU00111,Beauty,Beauty Item 111,1221.32,Premium,2023-01-01
+SKU00112,Grocery & Pantry,Grocery & Pantry Item 112,381.43,Value,2023-01-01
+SKU00113,Electronics Accessories,Electronics Accessories Item 113,791.96,Value,2023-01-01
+SKU00114,Grocery & Pantry,Grocery & Pantry Item 114,874.69,Standard,2023-01-01
+SKU00115,Personal Care,Personal Care Item 115,508.44,Standard,2023-01-01
+SKU00116,Electronics Accessories,Electronics Accessories Item 116,1554.3,Standard,2023-01-01
+SKU00117,Grocery & Pantry,Grocery & Pantry Item 117,267.7,Value,2023-01-01
+SKU00118,Home Essentials,Home Essentials Item 118,463.99,Standard,2023-01-01
+SKU00119,Home Essentials,Home Essentials Item 119,727.78,Value,2023-01-01
+SKU00120,Home Essentials,Home Essentials Item 120,1362.8,Standard,2023-01-01
+SKU00121,Home Essentials,Home Essentials Item 121,1160.51,Value,2023-01-01
+SKU00122,Home Essentials,Home Essentials Item 122,460.53,Premium,2023-01-01
+SKU00123,Kitchen,Kitchen Item 123,2350.97,Standard,2023-01-01
+SKU00124,Beauty,Beauty Item 124,1727.88,Value,2023-01-01
+SKU00125,Home Essentials,Home Essentials Item 125,322.64,Value,2023-01-01
+SKU00126,Kitchen,Kitchen Item 126,514.48,Value,2023-01-01
+SKU00127,Kitchen,Kitchen Item 127,709.65,Standard,2023-01-01
+SKU00128,Personal Care,Personal Care Item 128,369.48,Value,2023-01-01
+SKU00129,Pet Supplies,Pet Supplies Item 129,596.57,Value,2023-01-01
+SKU00130,Kitchen,Kitchen Item 130,1789.64,Standard,2023-01-01
+SKU00131,Grocery & Pantry,Grocery & Pantry Item 131,792.37,Standard,2023-01-01
+SKU00132,Home Essentials,Home Essentials Item 132,689.37,Standard,2023-01-01
+SKU00133,Kitchen,Kitchen Item 133,1530.42,Value,2023-01-01
+SKU00134,Personal Care,Personal Care Item 134,385.04,Standard,2023-01-01
+SKU00135,Pet Supplies,Pet Supplies Item 135,743.38,Value,2023-01-01
+SKU00136,Kitchen,Kitchen Item 136,1333.13,Premium,2023-01-01
+SKU00137,Grocery & Pantry,Grocery & Pantry Item 137,169.78,Standard,2023-01-01
+SKU00138,Kitchen,Kitchen Item 138,2521.93,Value,2023-01-01
+SKU00139,Fitness & Wellness,Fitness & Wellness Item 139,2383.85,Value,2023-01-01
+SKU00140,Grocery & Pantry,Grocery & Pantry Item 140,363.13,Standard,2023-01-01
+SKU00141,Grocery & Pantry,Grocery & Pantry Item 141,427.88,Standard,2023-01-01
+SKU00142,Electronics Accessories,Electronics Accessories Item 142,3871.78,Value,2023-01-01
+SKU00143,Grocery & Pantry,Grocery & Pantry Item 143,237.53,Premium,2023-01-01
+SKU00144,Beauty,Beauty Item 144,1379.61,Standard,2023-01-01
+SKU00145,Beauty,Beauty Item 145,1692.1,Value,2023-01-01
+SKU00146,Personal Care,Personal Care Item 146,560.17,Standard,2023-01-01
+SKU00147,Beauty,Beauty Item 147,1309.83,Premium,2023-01-01
+SKU00148,Grocery & Pantry,Grocery & Pantry Item 148,441.71,Value,2023-01-01
+SKU00149,Personal Care,Personal Care Item 149,737.1,Value,2023-01-01
+SKU00150,Fitness & Wellness,Fitness & Wellness Item 150,556.67,Value,2023-01-01
+SKU00151,Grocery & Pantry,Grocery & Pantry Item 151,342.4,Premium,2023-01-01
+SKU00152,Home Essentials,Home Essentials Item 152,467.54,Standard,2023-01-01
+SKU00153,Grocery & Pantry,Grocery & Pantry Item 153,904.65,Premium,2023-01-01
+SKU00154,Kitchen,Kitchen Item 154,763.32,Standard,2023-01-01
+SKU00155,Fitness & Wellness,Fitness & Wellness Item 155,1244.96,Standard,2023-01-01
+SKU00156,Electronics Accessories,Electronics Accessories Item 156,1687.95,Premium,2023-01-01
+SKU00157,Grocery & Pantry,Grocery & Pantry Item 157,1059.15,Standard,2023-01-01
+SKU00158,Pet Supplies,Pet Supplies Item 158,1409.96,Value,2023-01-01
+SKU00159,Beauty,Beauty Item 159,761.64,Value,2023-01-01
+SKU00160,Home Essentials,Home Essentials Item 160,770.82,Value,2023-01-01
+SKU00161,Personal Care,Personal Care Item 161,343.85,Standard,2023-01-01
+SKU00162,Grocery & Pantry,Grocery & Pantry Item 162,476.38,Value,2023-01-01
+SKU00163,Personal Care,Personal Care Item 163,681.08,Premium,2023-01-01
+SKU00164,Home Essentials,Home Essentials Item 164,545.41,Premium,2023-01-01
+SKU00165,Home Essentials,Home Essentials Item 165,1682.87,Premium,2023-01-01
+SKU00166,Grocery & Pantry,Grocery & Pantry Item 166,491.85,Standard,2023-01-01
+SKU00167,Grocery & Pantry,Grocery & Pantry Item 167,132.73,Standard,2023-01-01
+SKU00168,Grocery & Pantry,Grocery & Pantry Item 168,284.26,Standard,2023-01-01
+SKU00169,Home Essentials,Home Essentials Item 169,1449.91,Value,2023-01-01
+SKU00170,Pet Supplies,Pet Supplies Item 170,719.44,Standard,2023-01-01
+SKU00171,Beauty,Beauty Item 171,617.82,Premium,2023-01-01
+SKU00172,Personal Care,Personal Care Item 172,245.79,Standard,2023-01-01
+SKU00173,Grocery & Pantry,Grocery & Pantry Item 173,453.58,Value,2023-01-01
+SKU00174,Beauty,Beauty Item 174,2423.69,Value,2023-01-01
+SKU00175,Grocery & Pantry,Grocery & Pantry Item 175,250.39,Premium,2023-01-01
+SKU00176,Home Essentials,Home Essentials Item 176,1134.42,Value,2023-01-01
+SKU00177,Home Essentials,Home Essentials Item 177,747.2,Standard,2023-01-01
+SKU00178,Grocery & Pantry,Grocery & Pantry Item 178,390.13,Premium,2023-01-01
+SKU00179,Home Essentials,Home Essentials Item 179,1345.22,Premium,2023-01-01
+SKU00180,Grocery & Pantry,Grocery & Pantry Item 180,488.28,Value,2023-01-01
+SKU00181,Grocery & Pantry,Grocery & Pantry Item 181,143.33,Standard,2023-01-01
+SKU00182,Personal Care,Personal Care Item 182,1176.71,Standard,2023-01-01
+SKU00183,Grocery & Pantry,Grocery & Pantry Item 183,110.0,Value,2023-01-01
+SKU00184,Pet Supplies,Pet Supplies Item 184,435.31,Standard,2023-01-01
+SKU00185,Home Essentials,Home Essentials Item 185,576.87,Standard,2023-01-01
+SKU00186,Home Essentials,Home Essentials Item 186,834.86,Standard,2023-01-01
+SKU00187,Home Essentials,Home Essentials Item 187,520.56,Standard,2023-01-01
+SKU00188,Beauty,Beauty Item 188,236.68,Standard,2023-01-01
+SKU00189,Personal Care,Personal Care Item 189,424.12,Standard,2023-01-01
+SKU00190,Beauty,Beauty Item 190,396.75,Premium,2023-01-01
+SKU00191,Home Essentials,Home Essentials Item 191,288.75,Value,2023-01-01
+SKU00192,Kitchen,Kitchen Item 192,687.46,Standard,2023-01-01
+SKU00193,Home Essentials,Home Essentials Item 193,3544.25,Premium,2023-01-01
+SKU00194,Grocery & Pantry,Grocery & Pantry Item 194,310.99,Standard,2023-01-01
+SKU00195,Grocery & Pantry,Grocery & Pantry Item 195,561.39,Standard,2023-01-01
+SKU00196,Kitchen,Kitchen Item 196,887.1,Value,2023-01-01
+SKU00197,Kitchen,Kitchen Item 197,1120.88,Standard,2023-01-01
+SKU00198,Fitness & Wellness,Fitness & Wellness Item 198,2317.8,Value,2023-01-01
+SKU00199,Beauty,Beauty Item 199,1093.78,Premium,2023-01-01
+SKU00200,Beauty,Beauty Item 200,717.18,Standard,2023-01-01
+SKU00201,Kitchen,Kitchen Item 201,1422.92,Premium,2023-01-01
+SKU00202,Grocery & Pantry,Grocery & Pantry Item 202,401.42,Premium,2023-01-01
+SKU00203,Personal Care,Personal Care Item 203,394.97,Value,2023-01-01
+SKU00204,Grocery & Pantry,Grocery & Pantry Item 204,276.85,Standard,2023-01-01
+SKU00205,Fitness & Wellness,Fitness & Wellness Item 205,2782.41,Standard,2023-01-01
+SKU00206,Kitchen,Kitchen Item 206,925.89,Value,2023-01-01
+SKU00207,Personal Care,Personal Care Item 207,449.98,Standard,2023-01-01
+SKU00208,Personal Care,Personal Care Item 208,511.84,Premium,2023-01-01
+SKU00209,Home Essentials,Home Essentials Item 209,1170.32,Value,2023-01-01
+SKU00210,Personal Care,Personal Care Item 210,388.6,Value,2023-01-01
+SKU00211,Fitness & Wellness,Fitness & Wellness Item 211,2475.31,Premium,2023-01-01
+SKU00212,Kitchen,Kitchen Item 212,2783.04,Value,2023-01-01
+SKU00213,Grocery & Pantry,Grocery & Pantry Item 213,159.28,Standard,2023-01-01
+SKU00214,Grocery & Pantry,Grocery & Pantry Item 214,1159.69,Premium,2023-01-01
+SKU00215,Personal Care,Personal Care Item 215,607.14,Standard,2023-01-01
+SKU00216,Home Essentials,Home Essentials Item 216,456.69,Value,2023-01-01
+SKU00217,Home Essentials,Home Essentials Item 217,777.62,Standard,2023-01-01
+SKU00218,Grocery & Pantry,Grocery & Pantry Item 218,918.1,Standard,2023-01-01
+SKU00219,Fitness & Wellness,Fitness & Wellness Item 219,371.09,Value,2023-01-01
+SKU00220,Home Essentials,Home Essentials Item 220,825.88,Value,2023-01-01
+SKU00221,Kitchen,Kitchen Item 221,630.48,Premium,2023-01-01
+SKU00222,Fitness & Wellness,Fitness & Wellness Item 222,2022.93,Standard,2023-01-01
+SKU00223,Home Essentials,Home Essentials Item 223,1346.19,Value,2023-01-01
+SKU00224,Beauty,Beauty Item 224,606.95,Value,2023-01-01
+SKU00225,Kitchen,Kitchen Item 225,798.02,Standard,2023-01-01
+SKU00226,Beauty,Beauty Item 226,1317.77,Value,2023-01-01
+SKU00227,Home Essentials,Home Essentials Item 227,671.07,Standard,2023-01-01
+SKU00228,Grocery & Pantry,Grocery & Pantry Item 228,347.19,Standard,2023-01-01
+SKU00229,Personal Care,Personal Care Item 229,917.14,Value,2023-01-01
+SKU00230,Personal Care,Personal Care Item 230,172.05,Standard,2023-01-01
+SKU00231,Kitchen,Kitchen Item 231,2075.71,Standard,2023-01-01
+SKU00232,Electronics Accessories,Electronics Accessories Item 232,509.21,Standard,2023-01-01
+SKU00233,Kitchen,Kitchen Item 233,2464.52,Value,2023-01-01
+SKU00234,Kitchen,Kitchen Item 234,1699.94,Premium,2023-01-01
+SKU00235,Beauty,Beauty Item 235,1016.19,Premium,2023-01-01
+SKU00236,Grocery & Pantry,Grocery & Pantry Item 236,699.27,Standard,2023-01-01
+SKU00237,Home Essentials,Home Essentials Item 237,974.29,Value,2023-01-01
+SKU00238,Grocery & Pantry,Grocery & Pantry Item 238,254.65,Standard,2023-01-01
+SKU00239,Beauty,Beauty Item 239,543.24,Standard,2023-01-01
+SKU00240,Kitchen,Kitchen Item 240,1343.16,Standard,2023-01-01
+SKU00241,Beauty,Beauty Item 241,366.26,Value,2023-01-01
+SKU00242,Personal Care,Personal Care Item 242,141.99,Standard,2023-01-01
+SKU00243,Grocery & Pantry,Grocery & Pantry Item 243,552.17,Premium,2023-01-01
+SKU00244,Kitchen,Kitchen Item 244,1982.91,Standard,2023-01-01
+SKU00245,Beauty,Beauty Item 245,2189.58,Premium,2023-01-01
+SKU00246,Personal Care,Personal Care Item 246,299.31,Premium,2023-01-01
+SKU00247,Grocery & Pantry,Grocery & Pantry Item 247,196.3,Standard,2023-01-01
+SKU00248,Grocery & Pantry,Grocery & Pantry Item 248,418.23,Premium,2023-01-01
+SKU00249,Personal Care,Personal Care Item 249,245.57,Premium,2023-01-01
+SKU00250,Grocery & Pantry,Grocery & Pantry Item 250,556.26,Standard,2023-01-01
+SKU00251,Fitness & Wellness,Fitness & Wellness Item 251,1271.97,Standard,2023-01-01
+SKU00252,Personal Care,Personal Care Item 252,389.67,Premium,2023-01-01
+SKU00253,Grocery & Pantry,Grocery & Pantry Item 253,642.54,Standard,2023-01-01
+SKU00254,Grocery & Pantry,Grocery & Pantry Item 254,250.49,Premium,2023-01-01
+SKU00255,Home Essentials,Home Essentials Item 255,1784.01,Standard,2023-01-01
+SKU00256,Electronics Accessories,Electronics Accessories Item 256,565.63,Standard,2023-01-01
+SKU00257,Personal Care,Personal Care Item 257,250.14,Standard,2023-01-01
+SKU00258,Fitness & Wellness,Fitness & Wellness Item 258,421.22,Standard,2023-01-01
+SKU00259,Grocery & Pantry,Grocery & Pantry Item 259,206.83,Standard,2023-01-01
+SKU00260,Grocery & Pantry,Grocery & Pantry Item 260,395.32,Value,2023-01-01
+SKU00261,Beauty,Beauty Item 261,889.84,Standard,2023-01-01
+SKU00262,Pet Supplies,Pet Supplies Item 262,1168.15,Value,2023-01-01
+SKU00263,Personal Care,Personal Care Item 263,516.04,Standard,2023-01-01
+SKU00264,Personal Care,Personal Care Item 264,356.99,Value,2023-01-01
+SKU00265,Kitchen,Kitchen Item 265,1078.89,Value,2023-01-01
+SKU00266,Home Essentials,Home Essentials Item 266,2024.27,Standard,2023-01-01
+SKU00267,Personal Care,Personal Care Item 267,1778.2,Value,2023-01-01
+SKU00268,Personal Care,Personal Care Item 268,257.66,Value,2023-01-01
+SKU00269,Fitness & Wellness,Fitness & Wellness Item 269,755.89,Value,2023-01-01
+SKU00270,Grocery & Pantry,Grocery & Pantry Item 270,300.15,Premium,2023-01-01
+SKU00271,Personal Care,Personal Care Item 271,441.93,Premium,2023-01-01
+SKU00272,Personal Care,Personal Care Item 272,962.46,Standard,2023-01-01
+SKU00273,Home Essentials,Home Essentials Item 273,563.17,Standard,2023-01-01
+SKU00274,Grocery & Pantry,Grocery & Pantry Item 274,385.5,Standard,2023-01-01
+SKU00275,Kitchen,Kitchen Item 275,597.88,Standard,2023-01-01
+SKU00276,Beauty,Beauty Item 276,942.71,Standard,2023-01-01
+SKU00277,Grocery & Pantry,Grocery & Pantry Item 277,129.09,Standard,2023-01-01
+SKU00278,Home Essentials,Home Essentials Item 278,857.24,Premium,2023-01-01
+SKU00279,Pet Supplies,Pet Supplies Item 279,483.34,Standard,2023-01-01
+SKU00280,Grocery & Pantry,Grocery & Pantry Item 280,421.69,Standard,2023-01-01
+SKU00281,Home Essentials,Home Essentials Item 281,473.07,Value,2023-01-01
+SKU00282,Home Essentials,Home Essentials Item 282,434.38,Standard,2023-01-01
+SKU00283,Kitchen,Kitchen Item 283,860.37,Premium,2023-01-01
+SKU00284,Grocery & Pantry,Grocery & Pantry Item 284,295.36,Standard,2023-01-01
+SKU00285,Grocery & Pantry,Grocery & Pantry Item 285,226.98,Value,2023-01-01
+SKU00286,Beauty,Beauty Item 286,1093.04,Value,2023-01-01
+SKU00287,Grocery & Pantry,Grocery & Pantry Item 287,615.01,Standard,2023-01-01
+SKU00288,Beauty,Beauty Item 288,1303.38,Value,2023-01-01
+SKU00289,Home Essentials,Home Essentials Item 289,702.68,Value,2023-01-01
+SKU00290,Home Essentials,Home Essentials Item 290,762.23,Standard,2023-01-01
+SKU00291,Home Essentials,Home Essentials Item 291,1720.9,Value,2023-01-01
+SKU00292,Beauty,Beauty Item 292,1210.01,Premium,2023-01-01
+SKU00293,Pet Supplies,Pet Supplies Item 293,337.34,Standard,2023-01-01
+SKU00294,Grocery & Pantry,Grocery & Pantry Item 294,1123.47,Standard,2023-01-01
+SKU00295,Grocery & Pantry,Grocery & Pantry Item 295,175.03,Standard,2023-01-01
+SKU00296,Home Essentials,Home Essentials Item 296,669.68,Value,2023-01-01
+SKU00297,Grocery & Pantry,Grocery & Pantry Item 297,308.5,Premium,2023-01-01
+SKU00298,Grocery & Pantry,Grocery & Pantry Item 298,152.0,Standard,2023-01-01
+SKU00299,Beauty,Beauty Item 299,854.35,Standard,2023-01-01
+SKU00300,Grocery & Pantry,Grocery & Pantry Item 300,843.26,Value,2023-01-01
+SKU00301,Grocery & Pantry,Grocery & Pantry Item 301,238.99,Premium,2023-01-01
+SKU00302,Fitness & Wellness,Fitness & Wellness Item 302,695.54,Standard,2023-01-01
+SKU00303,Home Essentials,Home Essentials Item 303,715.63,Standard,2023-01-01
+SKU00304,Personal Care,Personal Care Item 304,636.67,Value,2023-01-01
+SKU00305,Grocery & Pantry,Grocery & Pantry Item 305,829.81,Standard,2023-01-01
+SKU00306,Personal Care,Personal Care Item 306,353.05,Standard,2023-01-01
+SKU00307,Grocery & Pantry,Grocery & Pantry Item 307,273.84,Premium,2023-01-01
+SKU00308,Fitness & Wellness,Fitness & Wellness Item 308,1681.96,Standard,2023-01-01
+SKU00309,Personal Care,Personal Care Item 309,504.76,Standard,2023-01-01
+SKU00310,Grocery & Pantry,Grocery & Pantry Item 310,423.73,Standard,2023-01-01
+SKU00311,Grocery & Pantry,Grocery & Pantry Item 311,303.29,Standard,2023-01-01
+SKU00312,Personal Care,Personal Care Item 312,533.42,Standard,2023-01-01
+SKU00313,Electronics Accessories,Electronics Accessories Item 313,988.25,Value,2023-01-01
+SKU00314,Grocery & Pantry,Grocery & Pantry Item 314,963.13,Premium,2023-01-01
+SKU00315,Home Essentials,Home Essentials Item 315,1419.68,Standard,2023-01-01
+SKU00316,Grocery & Pantry,Grocery & Pantry Item 316,316.6,Standard,2023-01-01
+SKU00317,Personal Care,Personal Care Item 317,1198.53,Value,2023-01-01
+SKU00318,Pet Supplies,Pet Supplies Item 318,746.07,Value,2023-01-01
+SKU00319,Beauty,Beauty Item 319,1467.72,Standard,2023-01-01
+SKU00320,Personal Care,Personal Care Item 320,190.35,Standard,2023-01-01
+SKU00321,Fitness & Wellness,Fitness & Wellness Item 321,4433.49,Standard,2023-01-01
+SKU00322,Personal Care,Personal Care Item 322,157.32,Value,2023-01-01
+SKU00323,Electronics Accessories,Electronics Accessories Item 323,5544.56,Standard,2023-01-01
+SKU00324,Personal Care,Personal Care Item 324,1290.35,Value,2023-01-01
+SKU00325,Grocery & Pantry,Grocery & Pantry Item 325,293.5,Standard,2023-01-01
+SKU00326,Grocery & Pantry,Grocery & Pantry Item 326,261.09,Value,2023-01-01
+SKU00327,Kitchen,Kitchen Item 327,2585.08,Standard,2023-01-01
+SKU00328,Fitness & Wellness,Fitness & Wellness Item 328,3246.23,Standard,2023-01-01
+SKU00329,Grocery & Pantry,Grocery & Pantry Item 329,250.75,Value,2023-01-01
+SKU00330,Grocery & Pantry,Grocery & Pantry Item 330,471.59,Standard,2023-01-01
+SKU00331,Pet Supplies,Pet Supplies Item 331,740.13,Premium,2023-01-01
+SKU00332,Personal Care,Personal Care Item 332,293.3,Premium,2023-01-01
+SKU00333,Beauty,Beauty Item 333,435.6,Standard,2023-01-01
+SKU00334,Grocery & Pantry,Grocery & Pantry Item 334,118.03,Value,2023-01-01
+SKU00335,Home Essentials,Home Essentials Item 335,953.13,Standard,2023-01-01
+SKU00336,Fitness & Wellness,Fitness & Wellness Item 336,2172.63,Premium,2023-01-01
+SKU00337,Personal Care,Personal Care Item 337,372.42,Value,2023-01-01
+SKU00338,Personal Care,Personal Care Item 338,353.44,Standard,2023-01-01
+SKU00339,Grocery & Pantry,Grocery & Pantry Item 339,749.7,Value,2023-01-01
+SKU00340,Home Essentials,Home Essentials Item 340,1087.3,Premium,2023-01-01
+SKU00341,Personal Care,Personal Care Item 341,221.64,Standard,2023-01-01
+SKU00342,Beauty,Beauty Item 342,501.12,Standard,2023-01-01
+SKU00343,Grocery & Pantry,Grocery & Pantry Item 343,202.14,Standard,2023-01-01
+SKU00344,Grocery & Pantry,Grocery & Pantry Item 344,671.44,Premium,2023-01-01
+SKU00345,Grocery & Pantry,Grocery & Pantry Item 345,706.78,Standard,2023-01-01
+SKU00346,Grocery & Pantry,Grocery & Pantry Item 346,358.5,Standard,2023-01-01
+SKU00347,Personal Care,Personal Care Item 347,1222.45,Standard,2023-01-01
+SKU00348,Grocery & Pantry,Grocery & Pantry Item 348,509.38,Premium,2023-01-01
+SKU00349,Grocery & Pantry,Grocery & Pantry Item 349,517.3,Premium,2023-01-01
+SKU00350,Grocery & Pantry,Grocery & Pantry Item 350,270.35,Premium,2023-01-01
+SKU00351,Grocery & Pantry,Grocery & Pantry Item 351,1117.46,Premium,2023-01-01
+SKU00352,Kitchen,Kitchen Item 352,873.81,Value,2023-01-01
+SKU00353,Grocery & Pantry,Grocery & Pantry Item 353,337.69,Standard,2023-01-01
+SKU00354,Grocery & Pantry,Grocery & Pantry Item 354,153.75,Value,2023-01-01
+SKU00355,Home Essentials,Home Essentials Item 355,1359.85,Standard,2023-01-01
+SKU00356,Grocery & Pantry,Grocery & Pantry Item 356,376.86,Value,2023-01-01
+SKU00357,Beauty,Beauty Item 357,296.49,Standard,2023-01-01
+SKU00358,Personal Care,Personal Care Item 358,770.49,Standard,2023-01-01
+SKU00359,Home Essentials,Home Essentials Item 359,869.78,Premium,2023-01-01
+SKU00360,Grocery & Pantry,Grocery & Pantry Item 360,277.4,Standard,2023-01-01
+SKU00361,Kitchen,Kitchen Item 361,2503.53,Value,2023-01-01
+SKU00362,Grocery & Pantry,Grocery & Pantry Item 362,429.21,Value,2023-01-01
+SKU00363,Pet Supplies,Pet Supplies Item 363,884.14,Standard,2023-01-01
+SKU00364,Beauty,Beauty Item 364,1191.23,Standard,2023-01-01
+SKU00365,Home Essentials,Home Essentials Item 365,1499.73,Standard,2023-01-01
+SKU00366,Grocery & Pantry,Grocery & Pantry Item 366,234.64,Value,2023-01-01
+SKU00367,Home Essentials,Home Essentials Item 367,1728.83,Premium,2023-01-01
+SKU00368,Beauty,Beauty Item 368,1295.0,Standard,2023-01-01
+SKU00369,Personal Care,Personal Care Item 369,1023.93,Standard,2023-01-01
+SKU00370,Beauty,Beauty Item 370,1113.63,Standard,2023-01-01
+SKU00371,Grocery & Pantry,Grocery & Pantry Item 371,341.59,Standard,2023-01-01
+SKU00372,Pet Supplies,Pet Supplies Item 372,917.03,Value,2023-01-01
+SKU00373,Pet Supplies,Pet Supplies Item 373,787.39,Standard,2023-01-01
+SKU00374,Home Essentials,Home Essentials Item 374,1723.42,Standard,2023-01-01
+SKU00375,Kitchen,Kitchen Item 375,1288.39,Standard,2023-01-01
+SKU00376,Fitness & Wellness,Fitness & Wellness Item 376,948.13,Premium,2023-01-01
+SKU00377,Grocery & Pantry,Grocery & Pantry Item 377,861.35,Value,2023-01-01
+SKU00378,Grocery & Pantry,Grocery & Pantry Item 378,621.33,Standard,2023-01-01
+SKU00379,Kitchen,Kitchen Item 379,1410.31,Standard,2023-01-01
+SKU00380,Home Essentials,Home Essentials Item 380,706.24,Standard,2023-01-01
+SKU00381,Home Essentials,Home Essentials Item 381,974.66,Premium,2023-01-01
+SKU00382,Personal Care,Personal Care Item 382,176.37,Standard,2023-01-01
+SKU00383,Fitness & Wellness,Fitness & Wellness Item 383,1937.24,Standard,2023-01-01
+SKU00384,Grocery & Pantry,Grocery & Pantry Item 384,245.65,Standard,2023-01-01
+SKU00385,Fitness & Wellness,Fitness & Wellness Item 385,1266.5,Standard,2023-01-01
+SKU00386,Personal Care,Personal Care Item 386,975.04,Standard,2023-01-01
+SKU00387,Pet Supplies,Pet Supplies Item 387,178.43,Premium,2023-01-01
+SKU00388,Beauty,Beauty Item 388,583.98,Value,2023-01-01
+SKU00389,Electronics Accessories,Electronics Accessories Item 389,1295.89,Value,2023-01-01
+SKU00390,Grocery & Pantry,Grocery & Pantry Item 390,178.06,Standard,2023-01-01
+SKU00391,Home Essentials,Home Essentials Item 391,492.13,Standard,2023-01-01
+SKU00392,Beauty,Beauty Item 392,1316.52,Standard,2023-01-01
+SKU00393,Beauty,Beauty Item 393,1603.68,Standard,2023-01-01
+SKU00394,Grocery & Pantry,Grocery & Pantry Item 394,391.13,Value,2023-01-01
+SKU00395,Beauty,Beauty Item 395,1150.53,Standard,2023-01-01
+SKU00396,Grocery & Pantry,Grocery & Pantry Item 396,700.77,Standard,2023-01-01
+SKU00397,Pet Supplies,Pet Supplies Item 397,744.16,Premium,2023-01-01
+SKU00398,Grocery & Pantry,Grocery & Pantry Item 398,1511.45,Premium,2023-01-01
+SKU00399,Grocery & Pantry,Grocery & Pantry Item 399,605.26,Premium,2023-01-01
+SKU00400,Kitchen,Kitchen Item 400,1602.35,Standard,2023-01-01
+SKU00401,Grocery & Pantry,Grocery & Pantry Item 401,153.33,Value,2023-01-01
+SKU00402,Grocery & Pantry,Grocery & Pantry Item 402,174.25,Standard,2023-01-01
+SKU00403,Grocery & Pantry,Grocery & Pantry Item 403,514.81,Standard,2023-01-01
+SKU00404,Beauty,Beauty Item 404,1786.56,Value,2023-01-01
+SKU00405,Electronics Accessories,Electronics Accessories Item 405,1862.44,Standard,2023-01-01
+SKU00406,Grocery & Pantry,Grocery & Pantry Item 406,467.78,Value,2023-01-01
+SKU00407,Grocery & Pantry,Grocery & Pantry Item 407,380.84,Standard,2023-01-01
+SKU00408,Home Essentials,Home Essentials Item 408,462.59,Value,2023-01-01
+SKU00409,Personal Care,Personal Care Item 409,304.5,Value,2023-01-01
+SKU00410,Pet Supplies,Pet Supplies Item 410,1509.47,Premium,2023-01-01
+SKU00411,Grocery & Pantry,Grocery & Pantry Item 411,417.87,Value,2023-01-01
+SKU00412,Home Essentials,Home Essentials Item 412,625.17,Premium,2023-01-01
+SKU00413,Grocery & Pantry,Grocery & Pantry Item 413,254.62,Value,2023-01-01
+SKU00414,Personal Care,Personal Care Item 414,1055.77,Value,2023-01-01
+SKU00415,Grocery & Pantry,Grocery & Pantry Item 415,536.52,Standard,2023-01-01
+SKU00416,Personal Care,Personal Care Item 416,337.3,Standard,2023-01-01
+SKU00417,Fitness & Wellness,Fitness & Wellness Item 417,754.23,Standard,2023-01-01
+SKU00418,Beauty,Beauty Item 418,423.73,Premium,2023-01-01
+SKU00419,Grocery & Pantry,Grocery & Pantry Item 419,821.61,Standard,2023-01-01
+SKU00420,Fitness & Wellness,Fitness & Wellness Item 420,1237.49,Premium,2023-01-01
+SKU00421,Kitchen,Kitchen Item 421,420.39,Standard,2023-01-01
+SKU00422,Grocery & Pantry,Grocery & Pantry Item 422,831.55,Standard,2023-01-01
+SKU00423,Grocery & Pantry,Grocery & Pantry Item 423,410.48,Standard,2023-01-01
+SKU00424,Home Essentials,Home Essentials Item 424,1578.11,Standard,2023-01-01
+SKU00425,Grocery & Pantry,Grocery & Pantry Item 425,555.85,Premium,2023-01-01
+SKU00426,Grocery & Pantry,Grocery & Pantry Item 426,392.34,Value,2023-01-01
+SKU00427,Grocery & Pantry,Grocery & Pantry Item 427,553.78,Standard,2023-01-01
+SKU00428,Kitchen,Kitchen Item 428,892.33,Premium,2023-01-01
+SKU00429,Pet Supplies,Pet Supplies Item 429,361.09,Standard,2023-01-01
+SKU00430,Grocery & Pantry,Grocery & Pantry Item 430,748.7,Standard,2023-01-01
+SKU00431,Fitness & Wellness,Fitness & Wellness Item 431,798.86,Standard,2023-01-01
+SKU00432,Grocery & Pantry,Grocery & Pantry Item 432,275.41,Value,2023-01-01
+SKU00433,Beauty,Beauty Item 433,581.63,Standard,2023-01-01
+SKU00434,Electronics Accessories,Electronics Accessories Item 434,1487.37,Value,2023-01-01
+SKU00435,Pet Supplies,Pet Supplies Item 435,839.1,Value,2023-01-01
+SKU00436,Home Essentials,Home Essentials Item 436,2097.84,Standard,2023-01-01
+SKU00437,Home Essentials,Home Essentials Item 437,931.19,Standard,2023-01-01
+SKU00438,Personal Care,Personal Care Item 438,279.63,Premium,2023-01-01
+SKU00439,Grocery & Pantry,Grocery & Pantry Item 439,379.97,Value,2023-01-01
+SKU00440,Personal Care,Personal Care Item 440,355.13,Value,2023-01-01
+SKU00441,Grocery & Pantry,Grocery & Pantry Item 441,555.8,Standard,2023-01-01
+SKU00442,Fitness & Wellness,Fitness & Wellness Item 442,1814.31,Premium,2023-01-01
+SKU00443,Personal Care,Personal Care Item 443,407.32,Standard,2023-01-01
+SKU00444,Grocery & Pantry,Grocery & Pantry Item 444,348.09,Standard,2023-01-01
+SKU00445,Electronics Accessories,Electronics Accessories Item 445,1091.33,Standard,2023-01-01
+SKU00446,Home Essentials,Home Essentials Item 446,920.79,Standard,2023-01-01
+SKU00447,Personal Care,Personal Care Item 447,184.52,Standard,2023-01-01
+SKU00448,Home Essentials,Home Essentials Item 448,727.44,Premium,2023-01-01
+SKU00449,Home Essentials,Home Essentials Item 449,864.44,Value,2023-01-01
+SKU00450,Home Essentials,Home Essentials Item 450,667.79,Standard,2023-01-01
+SKU00451,Grocery & Pantry,Grocery & Pantry Item 451,445.15,Standard,2023-01-01
+SKU00452,Beauty,Beauty Item 452,836.86,Standard,2023-01-01
+SKU00453,Personal Care,Personal Care Item 453,552.69,Standard,2023-01-01
+SKU00454,Home Essentials,Home Essentials Item 454,600.77,Standard,2023-01-01
+SKU00455,Personal Care,Personal Care Item 455,583.09,Standard,2023-01-01
+SKU00456,Electronics Accessories,Electronics Accessories Item 456,1670.77,Value,2023-01-01
+SKU00457,Home Essentials,Home Essentials Item 457,1568.34,Standard,2023-01-01
+SKU00458,Kitchen,Kitchen Item 458,441.74,Standard,2023-01-01
+SKU00459,Kitchen,Kitchen Item 459,836.73,Standard,2023-01-01
+SKU00460,Kitchen,Kitchen Item 460,729.58,Standard,2023-01-01
+SKU00461,Grocery & Pantry,Grocery & Pantry Item 461,226.78,Premium,2023-01-01
+SKU00462,Home Essentials,Home Essentials Item 462,493.18,Standard,2023-01-01
+SKU00463,Home Essentials,Home Essentials Item 463,886.77,Premium,2023-01-01
+SKU00464,Home Essentials,Home Essentials Item 464,2183.34,Standard,2023-01-01
+SKU00465,Grocery & Pantry,Grocery & Pantry Item 465,786.47,Standard,2023-01-01
+SKU00466,Kitchen,Kitchen Item 466,306.48,Standard,2023-01-01
+SKU00467,Electronics Accessories,Electronics Accessories Item 467,867.57,Standard,2023-01-01
+SKU00468,Pet Supplies,Pet Supplies Item 468,1540.53,Standard,2023-01-01
+SKU00469,Home Essentials,Home Essentials Item 469,1085.66,Standard,2023-01-01
+SKU00470,Personal Care,Personal Care Item 470,300.78,Value,2023-01-01
+SKU00471,Home Essentials,Home Essentials Item 471,2747.05,Standard,2023-01-01
+SKU00472,Kitchen,Kitchen Item 472,1005.99,Standard,2023-01-01
+SKU00473,Beauty,Beauty Item 473,562.81,Value,2023-01-01
+SKU00474,Personal Care,Personal Care Item 474,404.71,Standard,2023-01-01
+SKU00475,Personal Care,Personal Care Item 475,399.95,Standard,2023-01-01
+SKU00476,Personal Care,Personal Care Item 476,493.03,Value,2023-01-01
+SKU00477,Pet Supplies,Pet Supplies Item 477,304.25,Standard,2023-01-01
+SKU00478,Fitness & Wellness,Fitness & Wellness Item 478,1651.65,Standard,2023-01-01
+SKU00479,Electronics Accessories,Electronics Accessories Item 479,2964.95,Value,2023-01-01
+SKU00480,Personal Care,Personal Care Item 480,1308.64,Standard,2023-01-01

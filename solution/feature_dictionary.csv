@@ -1,0 +1,18 @@
+feature,definition,availability/lookback
+orders_1m,Qualifying delivered orders placed in prior 1 calendar month,Order placed_at < cutoff and final status known via status_updated_at < cutoff
+orders_3m,Qualifying delivered orders placed in prior 3 months,Same; prior 3-month window
+orders_6m,Qualifying delivered orders placed in prior 6 months,Same; prior 6-month window
+sales_3m,Sum merchandise line totals for qualifying prior 3m orders,Same; line_total_inr excludes shipping
+sales_6m,Sum merchandise line totals for qualifying prior 6m orders,Same
+avg_basket_3m,Mean merchandise value per qualifying order in prior 3m,Same
+days_since_last_purchase,Days since most recent qualifying order placed before cutoff and status known,Order status_updated_at < cutoff
+late_deliveries_3m,Count prior-3m deliveries delivered before cutoff with days_late > 0,delivered_at < cutoff
+avg_days_late_3m,Mean days late for deliveries observable before cutoff,delivered_at < cutoff
+tickets_3m,Support tickets opened in prior 3m,opened_at < cutoff
+unresolved_tickets_asof,Tickets opened before cutoff and not resolved before cutoff,opened_at < cutoff and (resolved_at null or >= cutoff)
+avg_rating_history,Mean feedback rating submitted before cutoff,submitted_at < cutoff
+sessions_1m,Unique deduplicated sessions in prior month,started_at < cutoff
+product_views_1m,Product views in prior month,started_at < cutoff
+add_to_cart_1m,Add-to-cart events in prior month,started_at < cutoff
+outreach_3m,Outreach attempts in prior 3m,contacted_at < cutoff
+category_breadth_6m,Distinct product categories in prior-6m qualifying orders,Order known delivered before cutoff; items/products lookup

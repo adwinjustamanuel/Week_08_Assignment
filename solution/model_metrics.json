@@ -1,0 +1,23 @@
+{
+  "train_rows": 63870,
+  "holdout_rows": 15600,
+  "train_purchase_rate": 0.3557851886644747,
+  "holdout_purchase_rate": 0.4190384615384615,
+  "holdout_auc": 0.651727700936475,
+  "threshold_0_5_precision": 0.6474327628361858,
+  "threshold_0_5_recall": 0.20253939115802355,
+  "confusion_matrix_tn_fp_fn_tp": [
+    8342,
+    721,
+    5213,
+    1324
+  ],
+  "logit_llf": -39692.33849902019,
+  "logit_llnull": -41576.46553055242,
+  "lr_stat": 3768.2540630644653,
+  "lr_pvalue": 0.0,
+  "model_top900_purchase_rate": 0.2411111111111111,
+  "rule_top900_purchase_rate": 0.36185185185185187,
+  "model_top900_n": 2700,
+  "rule_top900_n": 2700
+}

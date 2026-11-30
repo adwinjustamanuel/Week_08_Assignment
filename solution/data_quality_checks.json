@@ -1,0 +1,11 @@
+{
+  "duplicate_session_ids": 372,
+  "deduplicated_sessions": 148846,
+  "unique_customer_ids": 5200,
+  "unique_order_ids": 48680,
+  "order_item_orphan_order_ids": 0,
+  "orders_missing_customer": 0,
+  "duplicate_customer_month_rows": 0,
+  "model_months": 18,
+  "target_delivered_orders": 39971
+}

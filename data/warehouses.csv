@@ -1,0 +1,9 @@
+warehouse_id,city,capacity_band,opened_at
+WH01,Gurugram,High,2022-03-01
+WH02,Delhi,High,2022-05-14
+WH03,Noida,Medium,2023-01-15
+WH04,Jaipur,Medium,2023-02-10
+WH05,Lucknow,Medium,2022-11-01
+WH06,Chandigarh,Low,2023-05-10
+WH07,Ahmedabad,Medium,2023-02-15
+WH08,Pune,High,2022-09-01

@@ -1,0 +1,8 @@
+test,statistic,p_value,effect_size_cramers_v,n,interpretation
+Chi-square: orders_3m groups vs purchased,860.1374213613892,3.919765898134275e-186,0.11604741296857667,63870,"Association, not causation; repeated customer-months violate simple independence."
+Chi-square: late_deliveries_3m groups vs purchased,455.8234660613798,1.7843499712950974e-98,0.08447921730573521,63870,"Association, not causation; repeated customer-months violate simple independence."
+Chi-square: tickets_3m groups vs purchased,162.64606774714898,4.8067898680268225e-36,0.050463030250498905,63870,"Association, not causation; repeated customer-months violate simple independence."
+Chi-square: sessions_1m groups vs purchased,1292.4335159269008,6.450712848085201e-280,0.14225110472496735,63870,"Association, not causation; repeated customer-months violate simple independence."
+Mann-Whitney: sales_3m by purchased,526111998.5,6.185625976151769e-160,-0.1253712078796383,63870,Non-parametric distribution comparison; repeated customer-months and confounding remain.
+Mann-Whitney: days_since_last_purchase by purchased,306642043.5,3.166106712424399e-104,0.11109971439775457,54358,Non-parametric distribution comparison; repeated customer-months and confounding remain.
+Mann-Whitney: avg_rating_history by purchased,296947204.5,8.687513540017071e-16,-0.04281669178417058,49281,Non-parametric distribution comparison; repeated customer-months and confounding remain.

@@ -1,0 +1,8 @@
+hypothesis,feature_idea,expected_signal,test,decision_if_unsupported
+Recent purchase frequency is positively associated with next-month purchase,orders_3m,Positive,Training cohort rates; logistic coefficient,Do not retain solely on intuition
+Recent merchandise sales may signal repeat purchasing,sales_3m,Positive or uncertain after frequency control,Training cohort rates; Mann-Whitney; adjusted logit,Drop if no incremental information
+Recent late deliveries reduce repeat purchase likelihood,late_deliveries_3m,Negative,Training cohort rates; Chi-square; adjusted logit,Check small counts and confounding
+Recent support burden may reduce repeat purchasing,tickets_3m; unresolved_tickets_asof,Negative / uncertain,Training cohort rates; Chi-square; adjusted logit,Separate ticket volume from unresolved status
+Recent app sessions and carts indicate intent,sessions_1m; add_to_cart_1m,Positive / uncertain,Training cohort rates; adjusted logit,Check whether sessions add value beyond purchase history
+Higher historical feedback ratings may be associated with retention,avg_rating_history,Positive,Training cohort rates; Mann-Whitney; adjusted logit,Retain missingness as no-rating indicator only if justified
+Broader category purchasing may indicate engagement,category_breadth_6m,Positive,Training cohort rates; adjusted logit,Remove if unstable or redundant

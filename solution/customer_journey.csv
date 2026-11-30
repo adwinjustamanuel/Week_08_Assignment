@@ -1,0 +1,323 @@
+timestamp,event,detail
+2024-02-24 00:00:00,Registered,Noida; channel=Paid Search
+2024-02-28 08:50:00,Order placed,OR000000762; final=DELIVERED; status known 2024-03-03 08:50:00
+2024-02-28 08:50:00,Basket line,SKU00006; qty=2; line INR 958.42
+2024-02-28 08:50:00,Basket line,SKU00111; qty=1; line INR 1133.51
+2024-02-28 09:34:00,Order placed,OR000000761; final=DELIVERED; status known 2024-03-02 09:34:00
+2024-02-28 09:34:00,Basket line,SKU00051; qty=1; line INR 1381.99
+2024-03-01 21:58:00,Basket line,SKU00067; qty=2; line INR 1299.52
+2024-03-01 21:58:00,Order placed,OR000001585; final=DELIVERED; status known 2024-03-05 21:58:00
+2024-03-02 09:34:00,Delivered,days late=0.0
+2024-03-03 08:50:00,Delivered,days late=0.0
+2024-03-05 21:58:00,Delivered,days late=0.0
+2024-03-14 08:50:00,Feedback,rating=5/5
+2024-03-17 21:58:00,Feedback,rating=3/5
+2024-03-20 17:47:00,App session,pages=1; product_views=0; carts=0
+2024-04-04 10:42:00,App session,pages=5; product_views=2; carts=0
+2024-04-05 15:57:00,Basket line,SKU00116; qty=1; line INR 1343.41
+2024-04-05 15:57:00,Order placed,OR000002635; final=DELIVERED; status known 2024-04-10 15:57:00
+2024-04-07 19:12:00,App session,pages=8; product_views=3; carts=0
+2024-04-10 15:57:00,Delivered,days late=0.0
+2024-04-12 15:57:00,Feedback,rating=5/5
+2024-04-13 06:59:00,App session,pages=2; product_views=0; carts=0
+2024-05-10 16:49:00,App session,pages=1; product_views=0; carts=0
+2024-05-20 11:58:00,Order placed,OR000003728; final=DELIVERED; status known 2024-05-21 11:58:00
+2024-05-20 11:58:00,Basket line,SKU00099; qty=1; line INR 737.19
+2024-05-21 11:58:00,Delivered,days late=0.0
+2024-05-24 07:11:00,App session,pages=1; product_views=0; carts=0
+2024-05-30 11:58:00,Feedback,rating=5/5
+2024-06-24 12:15:00,App session,pages=5; product_views=3; carts=0
+2024-07-03 14:51:00,Order placed,OR000006327; final=DELIVERED; status known 2024-07-09 14:51:00
+2024-07-03 14:51:00,Basket line,SKU00301; qty=2; line INR 473.78
+2024-07-03 14:51:00,Basket line,SKU00016; qty=1; line INR 563.13
+2024-07-03 14:51:00,Basket line,SKU00290; qty=1; line INR 709.09
+2024-07-03 14:51:00,Basket line,SKU00276; qty=1; line INR 934.89
+2024-07-09 14:51:00,Delivered,days late=0.0
+2024-07-11 08:29:00,App session,pages=8; product_views=4; carts=1
+2024-07-29 11:01:00,App session,pages=7; product_views=5; carts=0
+2024-08-04 22:28:00,App session,pages=6; product_views=2; carts=0
+2024-08-05 23:29:00,App session,pages=11; product_views=6; carts=1
+2024-08-13 19:46:00,App session,pages=7; product_views=2; carts=0
+2024-08-14 11:11:00,Basket line,SKU00235; qty=1; line INR 1059.85
+2024-08-14 11:11:00,Basket line,SKU00166; qty=1; line INR 462.66
+2024-08-14 11:11:00,Basket line,SKU00115; qty=1; line INR 475.59
+2024-08-14 11:11:00,Basket line,SKU00225; qty=1; line INR 776.10
+2024-08-14 11:11:00,Order placed,OR000007910; final=DELIVERED; status known 2024-08-20 11:11:00
+2024-08-15 18:53:00,App session,pages=6; product_views=3; carts=1
+2024-08-20 11:11:00,Delivered,days late=0.0
+2024-08-20 19:49:00,Basket line,SKU00222; qty=1; line INR 1829.08
+2024-08-20 19:49:00,Basket line,SKU00215; qty=1; line INR 556.26
+2024-08-20 19:49:00,Order placed,OR000007908; final=DELIVERED; status known 2024-08-21 19:49:00
+2024-08-20 19:49:00,Basket line,SKU00151; qty=2; line INR 608.30
+2024-08-20 20:57:00,Basket line,SKU00062; qty=1; line INR 793.60
+2024-08-20 20:57:00,Order placed,OR000007906; final=DELIVERED; status known 2024-08-22 20:57:00
+2024-08-21 19:49:00,Delivered,days late=0.0
+2024-08-22 20:57:00,Delivered,days late=0.0
+2024-08-24 11:11:00,Feedback,rating=5/5
+2024-08-25 16:40:00,Order placed,OR000007907; final=DELIVERED; status known 2024-08-28 16:40:00
+2024-08-25 16:40:00,Basket line,SKU00065; qty=1; line INR 1504.68
+2024-08-25 16:40:00,Basket line,SKU00361; qty=1; line INR 2627.80
+2024-08-25 20:57:00,Feedback,rating=4/5
+2024-08-28 11:52:00,Order placed,OR000007909; final=DELIVERED; status known 2024-09-01 11:52:00
+2024-08-28 11:52:00,Basket line,SKU00294; qty=1; line INR 1153.81
+2024-08-28 11:52:00,Basket line,SKU00456; qty=1; line INR 1693.84
+2024-08-28 16:40:00,Delivered,days late=0.0
+2024-08-29 08:21:00,App session,pages=3; product_views=1; carts=0
+2024-09-01 11:52:00,Delivered,days late=0.0
+2024-09-01 19:49:00,Feedback,rating=5/5
+2024-09-03 11:32:00,Basket line,SKU00185; qty=1; line INR 565.28
+2024-09-03 11:32:00,Order placed,OR000009565; final=DELIVERED; status known 2024-09-07 11:32:00
+2024-09-03 11:32:00,Basket line,SKU00152; qty=1; line INR 537.69
+2024-09-03 11:32:00,Basket line,SKU00408; qty=1; line INR 506.72
+2024-09-03 11:56:00,Basket line,SKU00046; qty=1; line INR 543.08
+2024-09-03 11:56:00,Basket line,SKU00381; qty=2; line INR 2148.14
+2024-09-03 11:56:00,Order placed,OR000009561; final=DELIVERED; status known 2024-09-04 11:56:00
+2024-09-04 11:56:00,Delivered,days late=0.0
+2024-09-04 13:05:00,App session,pages=5; product_views=2; carts=0
+2024-09-06 16:40:00,Feedback,rating=3/5
+2024-09-07 11:32:00,Delivered,days late=0.0
+2024-09-08 11:29:00,App session,pages=2; product_views=1; carts=0
+2024-09-08 11:32:00,Support ticket opened,Product / Delivery Question; final=RESOLVED; resolved=2024-09-26 11:32:00
+2024-09-08 11:52:00,Feedback,rating=3/5
+2024-09-11 18:07:00,Basket line,SKU00012; qty=1; line INR 546.66
+2024-09-11 18:07:00,Basket line,SKU00311; qty=1; line INR 309.35
+2024-09-11 18:07:00,Order placed,OR000009564; final=DELIVERED; status known 2024-09-15 18:07:00
+2024-09-12 21:57:00,Basket line,SKU00422; qty=1; line INR 858.48
+2024-09-12 21:57:00,Basket line,SKU00438; qty=1; line INR 243.70
+2024-09-12 21:57:00,Basket line,SKU00044; qty=1; line INR 1133.25
+2024-09-12 21:57:00,Order placed,OR000009562; final=DELIVERED; status known 2024-09-15 21:57:00
+2024-09-12 21:57:00,Basket line,SKU00196; qty=2; line INR 1729.00
+2024-09-15 06:46:00,App session,pages=6; product_views=5; carts=0
+2024-09-15 18:07:00,Delivered,days late=0.0
+2024-09-15 21:57:00,Delivered,days late=0.0
+2024-09-16 11:56:00,Feedback,rating=5/5
+2024-09-21 07:09:00,App session,pages=2; product_views=1; carts=0
+2024-09-24 14:43:00,App session,pages=6; product_views=2; carts=0
+2024-09-24 20:00:00,App session,pages=3; product_views=0; carts=0
+2024-09-24 21:57:00,Feedback,rating=3/5
+2024-09-27 10:48:00,Basket line,SKU00406; qty=1; line INR 417.28
+2024-09-27 10:48:00,Order placed,OR000009563; final=DELIVERED; status known 2024-10-01 10:48:00
+2024-09-27 10:48:00,Basket line,SKU00461; qty=1; line INR 255.20
+2024-09-27 10:48:00,Basket line,SKU00212; qty=1; line INR 2424.78
+2024-09-28 14:46:00,Basket line,SKU00125; qty=1; line INR 374.85
+2024-09-28 14:46:00,Order placed,OR000009566; final=DELIVERED; status known 2024-10-01 14:46:00
+2024-09-28 14:46:00,Basket line,SKU00112; qty=1; line INR 349.28
+2024-09-28 14:46:00,Basket line,SKU00257; qty=2; line INR 505.44
+2024-09-28 14:46:00,Basket line,SKU00342; qty=1; line INR 517.69
+2024-09-28 14:46:00,Basket line,SKU00147; qty=1; line INR 1307.86
+2024-09-30 08:51:00,App session,pages=3; product_views=2; carts=0
+2024-10-01 10:48:00,Delivered,days late=0.0
+2024-10-01 14:46:00,Delivered,days late=0.0
+2024-10-02 12:40:00,App session,pages=7; product_views=4; carts=0
+2024-10-05 13:15:00,App session,pages=2; product_views=0; carts=0
+2024-10-06 14:46:00,Feedback,rating=4/5
+2024-10-12 08:25:00,Basket line,SKU00014; qty=1; line INR 456.44
+2024-10-12 08:25:00,Order placed,OR000011551; final=DELIVERED; status known 2024-10-14 08:25:00
+2024-10-13 10:48:00,Feedback,rating=4/5
+2024-10-14 08:25:00,Delivered,days late=0.0
+2024-10-16 12:48:00,Basket line,SKU00065; qty=1; line INR 1433.23
+2024-10-16 12:48:00,Basket line,SKU00407; qty=2; line INR 653.10
+2024-10-16 12:48:00,Basket line,SKU00346; qty=1; line INR 387.17
+2024-10-16 12:48:00,Order placed,OR000011548; final=DELIVERED; status known 2024-10-18 12:48:00
+2024-10-18 12:48:00,Delivered,days late=0.0
+2024-10-20 22:09:00,Basket line,SKU00082; qty=1; line INR 893.89
+2024-10-20 22:09:00,Basket line,SKU00200; qty=1; line INR 702.29
+2024-10-20 22:09:00,Order placed,OR000011550; final=DELIVERED; status known 2024-10-25 22:09:00
+2024-10-21 23:09:00,App session,pages=5; product_views=3; carts=0
+2024-10-24 12:48:00,Feedback,rating=5/5
+2024-10-25 22:09:00,Delivered,days late=0.0
+2024-10-28 16:43:00,Basket line,SKU00079; qty=1; line INR 664.12
+2024-10-28 16:43:00,Order placed,OR000011549; final=CANCELLED; status known 2024-10-30 16:43:00
+2024-11-01 10:15:00,Basket line,SKU00016; qty=2; line INR 1032.42
+2024-11-01 10:15:00,Basket line,SKU00157; qty=1; line INR 1020.38
+2024-11-01 10:15:00,Basket line,SKU00314; qty=2; line INR 1676.20
+2024-11-01 10:15:00,Order placed,OR000013929; final=DELIVERED; status known 2024-11-02 10:15:00
+2024-11-02 10:15:00,Delivered,days late=0.0
+2024-11-03 09:00:00,Service outreach,Prior Support Issue; Phone; Reached
+2024-11-06 22:09:00,Feedback,rating=4/5
+2024-11-07 17:31:00,App session,pages=4; product_views=2; carts=0
+2024-11-07 22:19:00,Basket line,SKU00332; qty=2; line INR 477.66
+2024-11-07 22:19:00,Basket line,SKU00139; qty=1; line INR 2183.89
+2024-11-07 22:19:00,Basket line,SKU00195; qty=1; line INR 530.51
+2024-11-07 22:19:00,Order placed,OR000013931; final=DELIVERED; status known 2024-11-15 22:19:00
+2024-11-09 17:44:00,App session,pages=7; product_views=2; carts=1
+2024-11-10 09:20:00,App session,pages=5; product_views=0; carts=0
+2024-11-10 14:55:00,App session,pages=3; product_views=1; carts=0
+2024-11-14 21:10:00,App session,pages=9; product_views=4; carts=1
+2024-11-14 21:46:00,Order placed,OR000013934; final=DELIVERED; status known 2024-11-20 21:46:00
+2024-11-14 21:46:00,Basket line,SKU00458; qty=1; line INR 426.79
+2024-11-14 21:46:00,Basket line,SKU00025; qty=1; line INR 1554.16
+2024-11-14 21:46:00,Basket line,SKU00376; qty=1; line INR 1055.37
+2024-11-14 21:46:00,Basket line,SKU00024; qty=1; line INR 768.21
+2024-11-15 22:19:00,Delivered,days late=4.0
+2024-11-17 15:34:00,App session,pages=6; product_views=3; carts=0
+2024-11-19 15:06:00,App session,pages=8; product_views=5; carts=2
+2024-11-20 21:46:00,Delivered,days late=0.0
+2024-11-24 18:43:00,Order placed,OR000013930; final=DELIVERED; status known 2024-11-29 18:43:00
+2024-11-24 18:43:00,Basket line,SKU00311; qty=1; line INR 306.06
+2024-11-25 21:42:00,App session,pages=3; product_views=1; carts=0
+2024-11-26 22:19:00,Feedback,rating=2/5
+2024-11-27 08:57:00,App session,pages=8; product_views=3; carts=1
+2024-11-28 22:00:00,Basket line,SKU00204; qty=1; line INR 294.05
+2024-11-28 22:00:00,Basket line,SKU00365; qty=1; line INR 1452.42
+2024-11-28 22:00:00,Basket line,SKU00245; qty=2; line INR 3911.84
+2024-11-28 22:00:00,Order placed,OR000013932; final=DELIVERED; status known 2024-12-05 22:00:00
+2024-11-28 22:00:00,Basket line,SKU00007; qty=1; line INR 396.30
+2024-11-29 07:48:00,App session,pages=1; product_views=0; carts=0
+2024-11-29 18:43:00,Delivered,days late=0.0
+2024-11-30 20:59:00,Basket line,SKU00008; qty=1; line INR 1563.19
+2024-11-30 20:59:00,Order placed,OR000013933; final=DELIVERED; status known 2024-12-03 20:59:00
+2024-11-30 20:59:00,Basket line,SKU00330; qty=1; line INR 475.39
+2024-12-02 21:46:00,Feedback,rating=5/5
+2024-12-03 20:59:00,Delivered,days late=0.0
+2024-12-05 22:00:00,Delivered,days late=0.0
+2024-12-08 20:59:00,Feedback,rating=5/5
+2024-12-14 22:00:00,Feedback,rating=4/5
+2024-12-15 11:29:00,App session,pages=4; product_views=1; carts=0
+2024-12-21 08:40:00,Basket line,SKU00396; qty=3; line INR 1951.74
+2024-12-21 08:40:00,Basket line,SKU00277; qty=1; line INR 138.96
+2024-12-21 08:40:00,Order placed,OR000016404; final=DELIVERED; status known 2024-12-26 08:40:00
+2024-12-22 16:37:00,Basket line,SKU00058; qty=2; line INR 1355.10
+2024-12-22 16:37:00,Order placed,OR000016401; final=DELIVERED; status known 2024-12-28 16:37:00
+2024-12-22 16:37:00,Basket line,SKU00207; qty=1; line INR 401.97
+2024-12-22 16:37:00,Basket line,SKU00466; qty=3; line INR 893.97
+2024-12-26 08:40:00,Delivered,days late=0.0
+2024-12-26 14:20:00,Basket line,SKU00356; qty=1; line INR 379.30
+2024-12-26 14:20:00,Order placed,OR000016402; final=DELIVERED; status known 2024-12-31 14:20:00
+2024-12-28 08:40:00,Feedback,rating=5/5
+2024-12-28 16:37:00,Delivered,days late=0.0
+2024-12-29 19:45:00,App session,pages=8; product_views=6; carts=1
+2024-12-31 07:23:00,App session,pages=4; product_views=3; carts=0
+2024-12-31 08:55:00,Basket line,SKU00307; qty=1; line INR 247.84
+2024-12-31 08:55:00,Basket line,SKU00114; qty=1; line INR 858.82
+2024-12-31 08:55:00,Basket line,SKU00188; qty=1; line INR 230.20
+2024-12-31 08:55:00,Order placed,OR000016406; final=DELIVERED; status known 2025-01-02 08:55:00
+2024-12-31 08:55:00,Basket line,SKU00089; qty=1; line INR 2754.16
+2024-12-31 08:55:00,Basket line,SKU00025; qty=1; line INR 1318.56
+2024-12-31 10:26:00,App session,pages=7; product_views=2; carts=0
+2024-12-31 13:17:00,Order placed,OR000016403; final=DELIVERED; status known 2025-01-06 13:17:00
+2024-12-31 13:17:00,Basket line,SKU00107; qty=1; line INR 331.81
+2024-12-31 13:18:00,Basket line,SKU00469; qty=1; line INR 997.90
+2024-12-31 13:18:00,Basket line,SKU00356; qty=4; line INR 1376.28
+2024-12-31 13:18:00,Basket line,SKU00071; qty=2; line INR 2118.24
+2024-12-31 13:18:00,Order placed,OR000016405; final=DELIVERED; status known 2025-01-03 13:18:00
+2024-12-31 14:20:00,Delivered,days late=0.0
+2025-01-02 08:55:00,Delivered,days late=0.0
+2025-01-03 13:18:00,Delivered,days late=0.0
+2025-01-05 16:37:00,Feedback,rating=4/5
+2025-01-06 13:17:00,Delivered,days late=0.0
+2025-01-08 11:36:00,Basket line,SKU00023; qty=1; line INR 912.56
+2025-01-08 11:36:00,Basket line,SKU00287; qty=1; line INR 647.20
+2025-01-08 11:36:00,Order placed,OR000018690; final=DELIVERED; status known 2025-01-11 11:36:00
+2025-01-09 08:55:00,Feedback,rating=4/5
+2025-01-09 10:24:00,Order placed,OR000018693; final=DELIVERED; status known 2025-01-11 10:24:00
+2025-01-09 10:24:00,Basket line,SKU00408; qty=1; line INR 528.45
+2025-01-09 10:24:00,Basket line,SKU00151; qty=1; line INR 331.86
+2025-01-11 10:24:00,Delivered,days late=0.0
+2025-01-11 11:36:00,Delivered,days late=0.0
+2025-01-12 10:24:00,Support ticket opened,Product / Delivery Question; final=RESOLVED; resolved=2025-01-16 10:24:00
+2025-01-14 22:18:00,App session,pages=4; product_views=2; carts=0
+2025-01-17 13:17:00,Feedback,rating=5/5
+2025-01-17 20:17:00,Order placed,OR000018694; final=DELIVERED; status known 2025-01-22 20:17:00
+2025-01-17 20:17:00,Basket line,SKU00186; qty=1; line INR 773.03
+2025-01-17 20:17:00,Basket line,SKU00402; qty=2; line INR 330.06
+2025-01-17 20:17:00,Basket line,SKU00185; qty=2; line INR 1120.14
+2025-01-21 16:13:00,App session,pages=10; product_views=8; carts=0
+2025-01-22 14:52:00,Order placed,OR000018691; final=RETURNED; status known 2025-02-02 14:52:00
+2025-01-22 14:52:00,Basket line,SKU00087; qty=1; line INR 372.39
+2025-01-22 14:52:00,Basket line,SKU00073; qty=1; line INR 444.09
+2025-01-22 20:17:00,Delivered,days late=0.0
+2025-01-23 10:24:00,Feedback,rating=5/5
+2025-01-23 14:52:00,Delivered,days late=0.0
+2025-01-23 14:52:00,Support ticket opened,Return / Refund; final=OPEN; resolved=NaT
+2025-01-24 14:05:00,App session,pages=7; product_views=3; carts=1
+2025-01-26 11:58:00,Order placed,OR000018692; final=CANCELLED; status known 2025-01-28 11:58:00
+2025-01-26 11:58:00,Basket line,SKU00083; qty=2; line INR 1018.78
+2025-01-26 11:58:00,Basket line,SKU00058; qty=1; line INR 584.02
+2025-01-26 11:58:00,Basket line,SKU00129; qty=2; line INR 1234.40
+2025-01-26 19:36:00,App session,pages=3; product_views=0; carts=0
+2025-01-26 20:17:00,Feedback,rating=4/5
+2025-01-28 09:41:00,App session,pages=5; product_views=0; carts=0
+2025-02-02 14:52:00,Feedback,rating=3/5
+2025-02-02 22:05:00,App session,pages=5; product_views=3; carts=0
+2025-02-12 23:09:00,App session,pages=6; product_views=2; carts=1
+2025-02-16 18:36:00,Order placed,OR000020645; final=DELIVERED; status known 2025-02-23 18:36:00
+2025-02-16 18:36:00,Basket line,SKU00301; qty=1; line INR 263.80
+2025-02-17 07:01:00,App session,pages=6; product_views=1; carts=0
+2025-02-23 18:36:00,Delivered,days late=0.0
+2025-02-23 18:52:00,App session,pages=11; product_views=6; carts=0
+2025-03-05 11:03:00,App session,pages=4; product_views=0; carts=0
+2025-03-10 20:42:00,Basket line,SKU00346; qty=1; line INR 366.03
+2025-03-10 20:42:00,Basket line,SKU00033; qty=1; line INR 413.02
+2025-03-10 20:42:00,Order placed,OR000022569; final=DELIVERED; status known 2025-03-13 20:42:00
+2025-03-10 20:42:00,Basket line,SKU00048; qty=1; line INR 683.77
+2025-03-10 20:42:00,Basket line,SKU00142; qty=2; line INR 8507.24
+2025-03-10 20:42:00,Basket line,SKU00053; qty=1; line INR 333.18
+2025-03-13 20:42:00,Delivered,days late=0.0
+2025-03-14 20:42:00,Feedback,rating=4/5
+2025-03-19 14:03:00,App session,pages=6; product_views=1; carts=0
+2025-04-08 15:18:00,App session,pages=6; product_views=3; carts=0
+2025-04-14 20:26:00,App session,pages=2; product_views=0; carts=0
+2025-04-16 17:10:00,Order placed,OR000024834; final=DELIVERED; status known 2025-04-21 17:10:00
+2025-04-16 17:10:00,Basket line,SKU00260; qty=1; line INR 438.69
+2025-04-16 23:56:00,App session,pages=3; product_views=1; carts=0
+2025-04-21 17:10:00,Delivered,days late=0.0
+2025-04-23 07:31:00,App session,pages=5; product_views=1; carts=0
+2025-04-23 23:58:00,App session,pages=6; product_views=2; carts=0
+2025-04-25 10:19:00,App session,pages=9; product_views=5; carts=0
+2025-04-30 17:10:00,Feedback,rating=4/5
+2025-05-05 22:47:00,Order placed,OR000027228; final=DELIVERED; status known 2025-05-07 22:47:00
+2025-05-05 22:47:00,Basket line,SKU00092; qty=2; line INR 2145.52
+2025-05-07 22:47:00,Delivered,days late=0.0
+2025-05-21 15:50:00,App session,pages=5; product_views=0; carts=0
+2025-05-26 12:37:00,Order placed,OR000027227; final=DELIVERED; status known 2025-06-01 12:37:00
+2025-05-26 12:37:00,Basket line,SKU00467; qty=1; line INR 877.11
+2025-05-31 19:24:00,App session,pages=3; product_views=1; carts=0
+2025-06-01 12:37:00,Delivered,days late=0.0
+2025-06-07 12:37:00,Feedback,rating=5/5
+2025-06-09 10:00:00,Order placed,OR000029528; final=DELIVERED; status known 2025-06-15 10:00:00
+2025-06-09 10:00:00,Basket line,SKU00107; qty=1; line INR 396.67
+2025-06-09 10:00:00,Basket line,SKU00391; qty=1; line INR 504.46
+2025-06-10 17:05:00,App session,pages=2; product_views=1; carts=0
+2025-06-11 19:32:00,App session,pages=6; product_views=4; carts=0
+2025-06-11 21:21:00,Order placed,OR000029527; final=DELIVERED; status known 2025-06-21 21:21:00
+2025-06-11 21:21:00,Basket line,SKU00457; qty=3; line INR 5522.31
+2025-06-11 21:21:00,Basket line,SKU00094; qty=1; line INR 585.74
+2025-06-15 10:00:00,Delivered,days late=0.0
+2025-06-21 21:21:00,Delivered,days late=6.0
+2025-06-22 21:21:00,Support ticket opened,Late Delivery; final=RESOLVED; resolved=2025-07-04 21:21:00
+2025-06-24 09:04:00,App session,pages=12; product_views=8; carts=0
+2025-06-25 08:33:00,App session,pages=6; product_views=4; carts=1
+2025-06-27 21:21:00,Feedback,rating=2/5
+2025-07-04 13:55:00,App session,pages=3; product_views=0; carts=0
+2025-07-23 09:52:00,Basket line,SKU00113; qty=1; line INR 818.84
+2025-07-23 09:52:00,Basket line,SKU00473; qty=1; line INR 594.28
+2025-07-23 09:52:00,Order placed,OR000031760; final=DELIVERED; status known 2025-07-25 09:52:00
+2025-07-25 09:52:00,Delivered,days late=0.0
+2025-07-25 15:30:00,App session,pages=4; product_views=1; carts=0
+2025-07-29 20:26:00,App session,pages=7; product_views=2; carts=0
+2025-07-30 10:05:00,Basket line,SKU00401; qty=2; line INR 293.78
+2025-07-30 10:05:00,Order placed,OR000031759; final=DELIVERED; status known 2025-08-04 10:05:00
+2025-07-30 10:05:00,Basket line,SKU00176; qty=1; line INR 1163.97
+2025-08-04 10:05:00,Delivered,days late=0.0
+2025-08-05 09:00:00,Service outreach,Recent Late Delivery; Phone; Message Delivered
+2025-08-05 09:52:00,Feedback,rating=5/5
+2025-08-17 11:21:00,App session,pages=7; product_views=4; carts=1
+2025-08-23 13:24:00,App session,pages=7; product_views=2; carts=1
+2025-08-26 22:35:00,App session,pages=2; product_views=0; carts=0
+2025-08-30 22:54:00,App session,pages=7; product_views=2; carts=1
+2025-09-06 15:17:00,App session,pages=9; product_views=4; carts=1
+2025-09-11 14:30:00,App session,pages=9; product_views=6; carts=1
+2025-09-14 13:40:00,App session,pages=2; product_views=1; carts=0
+2025-09-27 10:36:00,App session,pages=3; product_views=1; carts=0
+2025-10-06 12:09:00,Basket line,SKU00060; qty=1; line INR 422.38
+2025-10-06 12:09:00,Order placed,OR000039838; final=DELIVERED; status known 2025-10-11 12:09:00
+2025-10-09 06:17:00,App session,pages=4; product_views=0; carts=0
+2025-10-11 12:09:00,Delivered,days late=0.0
+2025-10-21 22:00:00,App session,pages=12; product_views=8; carts=0
+2025-11-13 14:35:00,Basket line,SKU00255; qty=1; line INR 1862.41
+2025-11-13 14:35:00,Order placed,OR000043206; final=DELIVERED; status known 2025-11-20 14:35:00
+2025-11-20 14:35:00,Delivered,days late=0.0
+2025-12-22 20:43:00,App session,pages=5; product_views=0; carts=0
+2025-12-24 21:44:00,App session,pages=6; product_views=2; carts=0
+2025-12-29 09:34:00,App session,pages=4; product_views=1; carts=0
